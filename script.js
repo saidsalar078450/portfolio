@@ -1,7 +1,7 @@
 
 // Initialize EmailJS
 emailjs.init({
-    publicKey: "30oQIIV9XmDEWVU8f"
+    publicKey: "DS43O3UzuStWcq1oE"
 });
 
 // Select Contact Form
