@@ -1,4 +1,3 @@
-
 // Initialize EmailJS
 emailjs.init({
     publicKey: "DS43O3UzuStWcq1oE"
